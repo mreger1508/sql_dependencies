@@ -1,0 +1,6 @@
+# ignore config
+config/config.yaml
+config/env.yaml
+
+# ignore pycache
+__pycache__
